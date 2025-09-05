@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Everlyn Catcher — Play</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="title">
+        <img src="https://i.imgur.com/Uy8BBvk.png" alt="Everlyn" class="logo" />
+        <div>
+          <h1>Everlyn Catcher</h1>
+          <p>Catch Everlyn, dodge ChatGPT & Claude — swipe or move your cursor</p>
+        </div>
+      </div>
+      <div class="hud">
+        <div class="hud-item">Score <strong id="score">0</strong></div>
+        <div class="hud-item">Lives <strong id="lives">3</strong></div>
+      </div>
+    </header>
+
+    <main class="stage">
+      <canvas id="game"></canvas>
+
+      <div class="panel" id="panel">
+        <h2 id="panel-title">Ready to play?</h2>
+        <div class="panel-controls">
+          <button id="startBtn" class="btn primary">Start</button>
+          <button id="restartBtn" class="btn ghost" style="display:none">Restart</button>
+        </div>
+        <p class="hint">Move the catcher with your mouse or finger. Catch Everlyn → +1. Catch ChatGPT/Claude → -1. Obstacles hurt more.</p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <small>Made with HTML, CSS & JS • Responsive • Touch & Mouse controls</small>
+    </footer>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
